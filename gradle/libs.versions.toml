@@ -1,0 +1,16 @@
+[versions]
+guice = "7.0.0"
+pdfbox = "3.0.8"
+tinylog = "2.7.0"
+gson = "2.14.0"
+flatlaf = "3.7.2"
+
+
+[libraries]
+guice = { module = "com.google.inject:guice", version.ref = "guice" }
+pdfbox = { module = "org.apache.pdfbox:pdfbox", version.ref = "pdfbox" }
+tinylog-api = { module = "org.tinylog:tinylog-api", version.ref = "tinylog" }
+tinylog-impl = { module = "org.tinylog:tinylog-impl", version.ref = "tinylog" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+flatlaf = { module = "com.formdev:flatlaf", version.ref = "flatlaf" }
+flatlaf-extras = { module = "com.formdev:flatlaf-extras", version.ref = "flatlaf" }
